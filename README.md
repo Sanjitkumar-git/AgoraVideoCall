@@ -15,7 +15,7 @@ Call logs saved locally with Hive
 
 Secure project structure with Provider state management
 
-#Tech Stack
+# Tech Stack
 
 Flutter (UI & Logic)
 
@@ -29,7 +29,7 @@ Hive + Hive Flutter (Local Call Log Storage)
 
 Provider (State Management)
 
-#Project Structure
+# Project Structure
 lib/
  ├── models/
  │    └── call_log.dart       # Hive model for call logs
